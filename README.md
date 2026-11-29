@@ -118,8 +118,8 @@ snhu-cs-guides/
 │ └── IT-235-Database-Design/
 │
 └── 📝 General Education/
-├── ENG-122-English-Composition/
-└── IDS-400-Ethics-Tech/
+  ├── ENG-122-English-Composition/
+  └── IDS-400-Ethics-Tech/
 ```
 
 Every course folder follows the same structure:
